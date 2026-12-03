@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 
 /**
  * Write a description of class Gamelibrary here.
@@ -8,26 +9,33 @@
 public class Gamelibrary  
 {
     // instance variables - replace the example below with your own
-    private int x;
-
+    public ArrayList<String> games;
+    int index = 0;
     /**
      * Constructor for objects of class Gamelibrary
      */
     public Gamelibrary()
     {
-        // initialise instance variables
-        x = 0;
+        games = new ArrayList<>();
+        
+        }
+    public void download(String gamename)
+    {
+     games.add("Fortnite");  
     }
-
     /**
      * An example of a method - replace this comment with your own
      *
      * @param  y  a sample parameter for a method
      * @return    the sum of x and y
      */
-    public int sampleMethod(int y)
+    public void listGames()
     {
-        // put your code here
-        return x + y;
+        
+        if(index >= 0 && index < games.size()) {
+            String gamelist = games.get(index);
+            System.out.println(games);
+            index++;
+        }
     }
 }
