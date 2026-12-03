@@ -7,5 +7,5 @@
  */
 public enum AgeRating
 {
-    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+    E,E10,TEEN,M17,A18;
 }
