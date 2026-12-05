@@ -8,26 +8,29 @@
 public class SinglePlayer extends Game
 {
     // instance variables - replace the example below with your own
-    private int x;
+    private int storyHours;
+    private boolean hasCampaign;
 
     /**
      * Constructor for objects of class SinglePlayer
      */
-    public SinglePlayer()
+    public SinglePlayer(String title, Genre genre, Platform platform, AgeRating ageRating,int storyHours, boolean hasCampaign)
     {
-        // initialise instance variables
-        x = 0;
+        super(title, genre, platform, ageRating);
+        this.storyHours = storyHours;
+        this.hasCampaign = hasCampaign;
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+    @Override
+    public String getGameModeDetails(){
+        return "Single-Player | Story Hours: " + storyHours + " | Has Campaign: " + hasCampaign;
+    }
+    
+    public int getStoryHours(){
+        return storyHours;
+    }
+    
+    public boolean hasCampaign(){
+        return hasCampaign;
     }
 }

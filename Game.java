@@ -14,7 +14,7 @@ public abstract class Game
         this.genre = genre;
         this.platform = platform;
         this.ageRating = ageRating;
-        ArrayList<Integer> ratings = new ArrayList<>();
+        this.ratings = new ArrayList<>();
 
     }
 
