@@ -9,7 +9,7 @@ public class Multiplayer extends Game
 {
     // instance variables
     private int maxPlayers;
-    private boolean isCoOp;
+    private boolean hasCampain;
 
     /**
      * Constructor for objects of class Multiplayer
@@ -18,20 +18,20 @@ public class Multiplayer extends Game
     {
         super(title, genre, platform, ageRating);
         this.maxPlayers = maxPlayers;
-        this.isCoOp = isCoOp;
+        this.hasCampain = hasCampain;
     }
 
     @Override
     public String getGameModeDetails(){
-        return "Multiplayer | Maximum Players: " + maxPlayers + " | Co-op: " + isCoOp;
+        return "Multiplayer | Maximum Players: " + maxPlayers + " | hasCampain: " + hasCampain;
     }
 
     public int getMaxPlayers(){
         return maxPlayers;
     }
 
-    public boolean isCoOp(){
-        return isCoOp;
+    public boolean hasCampain(){
+        return hasCampain;
     }
 }
     

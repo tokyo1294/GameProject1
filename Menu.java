@@ -24,10 +24,14 @@ public class Menu
             System.out.println("0. Exit");
             System.out.println("========================");
             System.out.print("Enter your choice: ");
-
-            choice = scanner.nextInt();
+            while(!scanner.hasNextInt()){
+            System.out.println("Please enter a valid number.");
             scanner.nextLine();
+            }
 
+           choice = scanner.nextInt();
+             scanner.nextLine();
+            
             if(choice == 1){
                 addSinglePlayer();
             }
