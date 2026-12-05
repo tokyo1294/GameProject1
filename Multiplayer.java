@@ -7,27 +7,31 @@
  */
 public class Multiplayer extends Game
 {
-    // instance variables - replace the example below with your own
-    private int x;
+    // instance variables
+    private int maxPlayers;
+    private boolean isCoOp;
 
     /**
      * Constructor for objects of class Multiplayer
      */
-    public Multiplayer()
+    public Multiplayer(String title, Genre genre, Platform platform, AgeRating ageRating, int maxPlayers, boolean isCoOp)
     {
-        // initialise instance variables
-        x = 0;
+        super(title, genre, platform, ageRating);
+        this.maxPlayers = maxPlayers;
+        this.isCoOp = isCoOp;
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+    @Override
+    public String getGameModeDetails(){
+        return "Multiplayer | Maximum Players: " + maxPlayers + " | Co-op: " + isCoOp;
+    }
+
+    public int getMaxPlayers(){
+        return maxPlayers;
+    }
+
+    public boolean isCoOp(){
+        return isCoOp;
     }
 }
+    
