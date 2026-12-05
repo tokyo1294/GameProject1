@@ -5,29 +5,32 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class Online extends Game
+ public class Online extends Game
 {
-    // instance variables - replace the example below with your own
-    private int x;
+    private String serverRegion;
+    private boolean requiresSubscription;
 
-    /**
-     * Constructor for objects of class Online
-     */
-    public Online()
+    public Online(String title, Genre genre, Platform platform,
+                  AgeRating ageRating, String serverRegion,
+                  boolean requiresSubscription)
     {
-        // initialise instance variables
-        x = 0;
+        super(title, genre, platform, ageRating);
+        this.serverRegion = serverRegion;
+        this.requiresSubscription = requiresSubscription;
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+    @Override
+    public String getGameModeDetails(){
+        return "Online | Server Region: " + serverRegion
+        + " | Requires Subscription: " + requiresSubscription;
+    }
+
+    public String getServerRegion(){
+        return serverRegion;
+    }
+
+    public boolean requiresSubscription(){
+        return requiresSubscription;
     }
 }
+    
