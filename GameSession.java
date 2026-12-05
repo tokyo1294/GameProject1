@@ -8,26 +8,34 @@
 public class GameSession
 {
     // instance variables - replace the example below with your own
-    private int x;
+    private Game game;
+    private int durationMinutes;
+    private String date;
 
     /**
      * Constructor for objects of class GameSession
      */
-    public GameSession()
+    public GameSession(Game game, int durationMinutes, String date)
     {
-        // initialise instance variables
-        x = 0;
+        this.game = game;
+        this.durationMinutes = durationMinutes;
+        this.date = date;
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+    public Game getGame(){
+        return game;
+    }
+    
+    public int getDurationMinutes(){
+        return durationMinutes;
+    }
+    
+    public String getDate(){
+        return date;
+    }
+    
+    @Override
+    public String toString(){
+        return "Date: " + date + " | Game: " + game.getTitle() + " | Duration: " + durationMinutes + " mins";
     }
 }
