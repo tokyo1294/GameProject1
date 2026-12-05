@@ -17,29 +17,33 @@ public class Gamelibrary
     public Gamelibrary()
     {
         games = new ArrayList<>();
-        
-        }
+
+    }
+
     public void displayGames(){
-    if(games.isEmpty()){
-        System.out.println("No games have been added.");
-    }
-    else{
-        for(Game game : games){
-            System.out.println("Title: " + game.getTitle());
-            System.out.println("Genre: " + game.getGenre());
-            System.out.println("Platform: " + game.getPlatform());
-            System.out.println("Age Rating: " + game.getAgeRating());
-            System.out.println(game.getGameModeDetails());
-            System.out.println("--------------------");
+        if(games.isEmpty()){
+            System.out.println("No games have been added.");
+        }
+        else{
+            for(Game game : games){
+                System.out.println("Title: " + game.getTitle());
+                System.out.println("Genre: " + game.getGenre());
+                System.out.println("Platform: " + game.getPlatform());
+                System.out.println("Age Rating: " + game.getAgeRating());
+                System.out.println(game.getGameModeDetails());
+                System.out.println("--------------------");
+            }
         }
     }
-}
-public int getGameCount(){
-    return games.size();
-}
-public void addGame(Game game){
-    games.add(game);
-}
+
+    public int getGameCount(){
+        return games.size();
+    }
+
+    public void addGame(Game game){
+        games.add(game);
+    }
+
     /**
      * An example of a method - replace this comment with your own
      *
@@ -48,7 +52,7 @@ public void addGame(Game game){
      */
     public void listGames()
     {
-        
+
         if(index >= 0 && index < games.size()) {
             Game gamelist = games.get(index);
             System.out.println(games);
