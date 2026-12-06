@@ -39,24 +39,7 @@ public class Gamelibrary
     public int getGameCount(){
         return games.size();
     }
-
     public void addGame(Game game){
         games.add(game);
-    }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public void listGames()
-    {
-
-        if(index >= 0 && index < games.size()) {
-            Game gamelist = games.get(index);
-            System.out.println(games);
-            index++;
-        }
     }
 }
