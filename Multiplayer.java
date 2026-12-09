@@ -40,39 +40,5 @@ public class Multiplayer extends Game {
         this.hasCampain = hasCampain;
     }
 
-    @Override
-    public boolean equals(Object obj){
-        if(this == obj){
-            return true;
-        }
-
-        if(obj == null || getClass() != obj.getClass()){
-            return false;
-        }
-
-        Multiplayer other = (Multiplayer) obj;
-
-        return java.util.Objects.equals(getTitle(), other.getTitle())
-            && getGenre() == other.getGenre()
-            && getPlatform() == other.getPlatform()
-            && getAgeRating() == other.getAgeRating()
-            && maxPlayers == other.maxPlayers
-            && hasCampain == other.hasCampain;
-    }
-
-    @Override
-    public String toString(){
-        return "Title: " + getTitle()
-            + " | Genre: " + getGenre()
-            + " | Platform: " + getPlatform()
-            + " | Age Rating: " + getAgeRating()
-            + " | Maximum Players: " + maxPlayers
-            + " | Has Campaign: " + hasCampain;
-    }
-
-    @Override
-    public int hashCode(){
-        return java.util.Objects.hash(getTitle(), getGenre(),
-            getPlatform(), getAgeRating(), maxPlayers, hasCampain);
-    }
+   
 }
