@@ -25,7 +25,7 @@ public class Menu
             System.out.println("========================");
             System.out.print("Enter your choice: ");
             while(!scanner.hasNextInt()){
-            System.out.println("Please enter a valid number.");
+            System.out.println(" Invalid choice, please enter a valid number.");
             scanner.nextLine();
             }
 
