@@ -10,7 +10,6 @@ public class Gamelibrary
 {
     // instance variables - replace the example below with your own
     public ArrayList<Game> games;
-    int index = 0;
     /**
      * Constructor for objects of class Gamelibrary
      */
