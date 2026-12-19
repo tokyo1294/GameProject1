@@ -1,42 +1,42 @@
-
-
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-/**
- * The test class GameSessionTest.
- *
- * @author  (your name)
- * @version (a version number or a date)
- */
-public class GameSessionTest
-{
-    /**
-     * Default constructor for test class GameSessionTest
-     */
-    public GameSessionTest()
-    {
-    }
+public class GameSessionTest {
+    private Game sampleGame;
+    private GameSession session;
 
-    /**
-     * Sets up the test fixture.
-     *
-     * Called before every test case method.
-     */
     @BeforeEach
-    public void setUp()
-    {
+    void setUp() {
+        sampleGame = new Multiplayer(
+            "Rocket League",
+            Genre.SPORTS,
+            Platform.PC,
+            AgeRating.E,
+            6,
+            false);
+     
+        session = new GameSession(sampleGame, 45, "2026-12-18");
+    }
+    @AfterEach
+void tearDown() {
+    session = null;
+    sampleGame = null;
+}
+     @Test
+    void testGetters() {
+        assertEquals(sampleGame, session.getGame());
+        assertEquals(45, session.getDurationMinutes());
+        assertEquals("2026-12-18", session.getDate());
     }
 
-    /**
-     * Tears down the test fixture.
-     *
-     * Called after every test case method.
-     */
-    @AfterEach
-    public void tearDown()
-    {
+    @Test
+    void testToString() {
+        String expected = "Date: 2026-12-18 | Game: Rocket League | Duration: 45 mins";
+        assertEquals(expected, session.toString());
     }
 }
+
+
+
